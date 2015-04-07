@@ -23,5 +23,5 @@ Most members of GOC who are involved in developing or deploying software should 
 
 Please add your favorite guides here:
 
- * [git cheat sheet](http://git.or.cz)
+ * [git reference](http://git-scm.com/docs)
 
