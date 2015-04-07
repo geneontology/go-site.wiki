@@ -21,4 +21,7 @@ Additionally, there are some nice features the ontology group will enjoy. For ex
 
 Most members of GOC who are involved in developing or deploying software should be familiar with git, github and features such as forks, branches, pull requests. Later on we will document best practices here. Of course, the overriding one is "commit early, commit often"
 
+Please add your favorite guides here:
+
+ * [git cheat sheet](http://git.or.cz)
 
