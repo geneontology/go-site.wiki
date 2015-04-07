@@ -6,12 +6,12 @@ Everyone in the GOC should sign up for an account. [Join here](https://github.co
 
 Here are some useful *repositories* (call these 'repos' if you want to sound like a git guru)
 
- * https://github.com/geneontology/go-site - where we track issue relating to the drupal site
- * https://github.com/geneontology/amigo
+ * https://github.com/geneontology/go-site - where we track issues relating to the Drupal site and metadata
+ * https://github.com/geneontology/amigo - AmiGO
  * https://github.com/geneontology/noctua
  * GO Ontology (to be moved)
  * PAINT (to be moved)
- * touchup (to be moved from Suzi's repo to geneontology)
+ * touchup (to be moved from Suzi's repo to the geneontology organization)
 
 For any 'repo', the part you care about most will be the link that says "issues" on the right hand side of the screen.
 
